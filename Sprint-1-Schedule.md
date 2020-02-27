@@ -1,0 +1,13 @@
+Sprint 1 Schedule
+- 2/26: Project Kickoff: https://doodle.com/poll/s4a5xw7uhdkxpg96 - FINAL
+  - 2/26, 5pm
+- 3/2: Backlog Creation: https://doodle.com/poll/zi94kmerf4ch39tx - FINAL
+  - 3/2, 5:30pm-6:30
+- 3/3: Sprint Planning: https://doodle.com/poll/a4g3dwcvqwc8pxr7 - FINAL
+  - 3/3, 3pm-4
+- 3/9: Backlog Grooming: https://doodle.com/poll/y9e9erxx7qbnqmbt - FINAL
+  - 3/9, 5pm-6
+- 3/24: Sprint Review: https://doodle.com/poll/ge33mx7gr89h6btt
+- 3/26: Stakeholder Demo: https://doodle.com/poll/akhpbk59cfsimzp6
+  - We need to schedule w the tutor, so pick some times that work, and I will as the tutor which one he can do.
+- 3/30: Team Retrospective: https://doodle.com/poll/dacr2tkte6885bpq
