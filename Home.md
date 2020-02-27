@@ -1,7 +1,7 @@
 # Sprint Schedule
 - Sprint 0
   - Due by March 03, 2020
-- Sprint 1
+- Sprint 1 [(Schedule)](https://github.com/nyu-software-engineering/spring-2020-idle-tower/wiki/Sprint-1-Schedule)
   - Due by March 26, 2020
 - Sprint 2
   - Due by April 14, 2020
