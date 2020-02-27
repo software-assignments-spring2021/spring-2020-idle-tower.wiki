@@ -1,0 +1,11 @@
+# Sprint Schedule
+- Sprint 0
+  - Due by March 03, 2020
+- Sprint 1
+  - Due by March 26, 2020
+- Sprint 2
+  - Due by April 14, 2020
+- Sprint 3
+  - Due by April 28, 2020
+- Sprint 4
+  - Due by May 07, 2020
