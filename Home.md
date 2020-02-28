@@ -9,3 +9,6 @@
   - Due by April 28, 2020
 - Sprint 4
   - Due by May 07, 2020
+
+# Daily Standup Schedule
+- Every Tuesday & Thursday, 12:15pm - 12:30pm (right before class)
