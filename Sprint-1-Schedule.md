@@ -7,8 +7,8 @@ Sprint 1 Schedule
   - **3/3, 3pm-4**
 - 3/9: Backlog Grooming: https://doodle.com/poll/y9e9erxx7qbnqmbt - **FINAL**
   - **3/9, 6pm-7**
-- 3/27: Sprint Review: https://doodle.com/poll/5wf9ppb2ctd2umzp
-  - **3/27, PENDING**
+- 3/27: Sprint Review: https://doodle.com/poll/5wf9ppb2ctd2umzp - **FINAL**
+  - **3/27, 1pm-1:45**
 - 3/26: Stakeholder Demo: TBA
   - We need to schedule w the tutor, so pick some times that work, and I will as the tutor which one he can do.
 - 3/30: Team Retrospective: TBA
