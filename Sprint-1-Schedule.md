@@ -9,6 +9,6 @@ Sprint 1 Schedule
   - **3/9, 6pm-7**
 - 3/27: Sprint Review: https://doodle.com/poll/5wf9ppb2ctd2umzp - **FINAL**
   - **3/27, 1pm-1:45**
-- 3/26: Stakeholder Demo: TBA
-  - We need to schedule w the tutor, so pick some times that work, and I will as the tutor which one he can do.
+- 4/10: Stakeholder Demo:  - **FINAL**
+  - **4/10, 4pm-4:30**
 - 3/30: Team Retrospective: TBA
