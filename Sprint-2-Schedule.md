@@ -1,6 +1,6 @@
 # Sprint 2 Schedule
 
-- Sprint Planning: https://doodle.com/poll/b92xzxt583tnyc63
+- Sprint Planning: https://doodle.com/poll/9ivuhknpbn8u44ay
 	- **4/14, XXpm-XXpm**
 - Backlog Grooming: DOODLE_URL
 	- **4/XX, XXpm-XXpm**
